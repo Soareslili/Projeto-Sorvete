@@ -1,0 +1,54 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    height: 20px;
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+
+}
+
+.nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    margin: 15px 20px;
+}
+
+.nav-bar h1 {
+    font-size: 2rem;
+  
+    
+}
+
+.nav-bar ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+  list-style: none;
+   
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-right: 35px;
+}
+
+.icon svg {
+    width: 20px;
+    height: 20px;
+}
