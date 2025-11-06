@@ -1,0 +1,73 @@
+🍦 Yummy Ice – Landing Page Interativa de Sorvetes
+
+O Yummy Ice é um site moderno e interativo desenvolvido para apresentar sabores artesanais de sorvete de forma envolvente e visualmente atraente.
+O projeto conta com transições suaves, mudança de cores dinâmicas, animações elegantes e um layout totalmente responsivo.
+
+✨ Funcionalidades Principais
+
+🎨 Design dinâmico: o fundo e o header mudam de cor conforme o sabor selecionado.
+
+🍓 Animações suaves: entrada do texto e botões com efeito fade-in-up.
+
+🧭 Navegação por setas: permite alternar entre os sabores.
+
+📱 Layout responsivo: adaptado para desktop, tablet e mobile.
+
+🧁 Componentes visuais destacados: imagens realistas dos sorvetes, tipografia marcante e botões personalizados.
+
+🧠 Aprendizados
+
+Durante o desenvolvimento deste projeto, foram aplicados conceitos de:
+
+Manipulação do DOM com JavaScript (para o carrossel e troca de cores);
+
+Uso de variáveis CSS personalizadas para temas dinâmicos;
+
+Animações e transições com keyframes e pseudo-classes;
+
+Estruturação semântica com HTML5 e boas práticas de CSS moderno;
+
+Criação de interface fluida e visualmente equilibrada com foco na experiência do usuário.
+
+🚀 Tecnologias Utilizadas
+
+🧩 HTML5
+
+🎨 CSS3 (Flexbox, variáveis, animações e transições)
+
+⚙️ JavaScript (ES6+)
+
+🖼️ Estrutura de Pastas
+📁 Yummy-Ice
+├─ 📁 assets/           # Imagens dos sabores (Morango, Chocolate, Limão, Uva, Açaí)
+├─ 📄 index.html        # Estrutura principal do site
+├─ 📄 style.css         # Estilos e animações
+└─ 📄 script.js         # Lógica do carrossel e mudança de cores
+
+💻 Como Executar o Projeto
+
+Faça o clone deste repositório:
+
+git clone https://github.com/SeuUsuario/Yummy-Ice.git
+
+
+Abra a pasta do projeto:
+
+cd Yummy-Ice
+
+
+Execute o arquivo index.html em seu navegador preferido.
+(Dica: use a extensão Live Server do VSCode para ver as transições em tempo real!)
+
+🌈 Preview
+
+🖼️ Interface principal:
+Sabor Morango
+
+
+Cada sabor traz um novo fundo colorido e conteúdo personalizado!
+
+💬 Créditos
+
+Projeto desenvolvido por Lidiane Santos (Lid.Dev) 💻
+Frontend focado em estética, animação e experiência do usuário.
